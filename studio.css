@@ -54,9 +54,11 @@ p, dd { color: var(--text); }
 .chapter-mast h1 { margin-top: 7px; font-size: clamp(1.4rem, 2.65vw, 2.15rem); }
 .home-content { margin-inline: auto; width: min(calc(100% - 2 * var(--edge)), clamp(940px, 180svh - 610px, 1160px)); }
 #film { margin: 0 auto; }
-.intro-section { padding-block: clamp(30px, 4.6vw, 64px) var(--space); text-align: center; }
-.intro-frame { margin-top: clamp(16px, 2vw, 25px); padding: clamp(6px, 1vw, 14px); border: 1px solid var(--line); border-radius: 12px; overflow-x: auto; }
+.intro-section { padding-block: clamp(30px, 4.6vw, 64px) var(--space); }
+.intro-frame { padding: clamp(6px, 1vw, 14px); border: 1px solid var(--line); border-radius: 12px; overflow-x: auto; }
 .intro-frame img { width: 100%; height: auto; }
+.intro-section figcaption { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 10px; color: var(--text); font-size: 1rem; line-height: 1.5; }
+.intro-section .intro-zoom { flex-shrink: 0; margin-top: 0; }
 .intro-zoom { display: none; }
 .research-notice { border-top: 1px solid var(--line); background: #f6f8fb; padding-block: clamp(32px, 4vw, 56px); }
 .notice-inner { max-width: 980px; }
