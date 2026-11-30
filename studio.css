@@ -219,6 +219,38 @@ tbody th { font-weight: 520; }
 .lift strong { min-width: 5.8em; color: var(--blue); font-weight: 750; }
 .bar-scale { flex: 1; min-width: 10px; height: 6px; border-radius: 9px; background: #eaf0f9; }
 .bar-scale span { display: block; height: 100%; border-radius: inherit; background: #7199df; }
+@media (min-width: 900px), (min-width: 760px) and (hover: hover) and (pointer: fine) {
+  :root { --space: clamp(36px, 5.8svh, 56px); }
+  .shell { width: min(60rem, calc(100% - 2 * var(--edge))); }
+  h2, .method-content h2 { font-size: clamp(1.45rem, 2vw, 1.75rem); }
+
+  .paper-mast { padding-block: clamp(20px, 3.5svh, 38px) clamp(16px, 2.5svh, 26px); }
+  .project-name { font-size: clamp(3.25rem, 8svh, 4.75rem); }
+  .paper-mast h1 { margin-top: 7px; font-size: clamp(1.45rem, 2vw, 1.8rem); }
+  .subtitle { margin-top: 5px; font-size: 1rem; }
+  .chapter-mast { padding-block: 20px 18px; }
+  .chapter-mast .project-name { font-size: clamp(2.8rem, 6svh, 3.4rem); }
+  .chapter-mast h1 { font-size: 1.5rem; }
+  .home-content { width: min(100% - 2 * var(--edge), 96svh, 52rem); }
+  .doc-links { margin-block: 12px 16px; }
+  .intro-section { padding-top: 30px; }
+
+  .gallery-heading, .method-production { padding-top: 26px; }
+  .case-panel { flex-basis: clamp(158px, 22.5svh, 186px); }
+  .case-header h2 { font-size: 1rem; }
+  #comparisons { padding-top: 26px; }
+  .grpo-comparison { width: min(100%, 68svh, 34rem); }
+  .fidelity-scene { width: min(100%, 54rem); }
+  #approaches { width: min(100%, 104svh, 50rem); margin-inline: auto; }
+
+  .figure-window { padding: 14px; }
+  .method-training { margin-top: var(--space); }
+  .training-layout { padding: 30px; gap: 30px; }
+  .training-detail { margin-inline: 30px; }
+  .results-page main { max-width: 53rem; }
+  .result-section:first-child { margin-top: 28px; }
+  th, td { padding: 9px 18px; }
+}
 @media (max-width: 620px) {
   .home-content { width: calc(100% - 2 * var(--edge)); }
   .subtitle { max-width: 38ch; }
