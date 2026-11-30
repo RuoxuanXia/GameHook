@@ -62,17 +62,15 @@ p, dd { color: var(--text); }
 .notice-inner { max-width: 980px; }
 .research-notice h2 { margin-bottom: 14px; text-align: center; color: var(--navy); }
 .research-notice h3 { margin-bottom: 6px; color: var(--ink); font-size: 1rem; font-weight: 750; letter-spacing: -.015em; }
-.notice-summary { max-width: 68ch; margin-inline: auto; text-align: center; text-wrap: pretty; }
 .notice-contact {
   display: flex; align-items: center; justify-content: space-between; gap: 18px 32px;
-  margin-top: clamp(22px, 3vw, 32px); padding: 18px clamp(16px, 2vw, 26px);
+  padding: 18px clamp(16px, 2vw, 26px);
   border-left: 3px solid #789cdc; background: #eaf1fb;
 }
 .notice-contact p { max-width: 56ch; }
 .notice-contact a { flex-shrink: 0; color: #234fa2; font-weight: 650; overflow-wrap: anywhere; }
 @media (max-width: 680px) {
   .notice-inner { width: calc(100% - 2 * max(20px, var(--edge))); }
-  .notice-summary { text-align: left; }
   .notice-contact { flex-direction: column; align-items: start; gap: 10px; }
 }
 @media (max-width: 800px) {
