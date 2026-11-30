@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="GameHook results from an online A/B test, offline evaluation and blinded expert comparisons.">
+  <title>Results | GameHook</title>
+  <link rel="icon" href="data:,">
+  <link rel="preload" href="type/montserrat.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="studio.css">
+
+</head>
+<body id="top" class="interior results-page">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="paper-mast chapter-mast">
+    <a class="project-name" href="index.html">GameHook</a>
+    <h1>Experimental results</h1>
+  </header>
+  <nav id="mainnav" aria-label="Project pages">
+    <a href="index.html">Overview</a>
+    <a href="examples.html">Examples</a>
+    <a href="method.html">Method</a>
+    <a href="results.html" aria-current="page">Results</a>
+  </nav>
+  <main id="main" class="shell">
+
+    <section class="result-section" id="evidence" aria-labelledby="trial-title">
+      <div class="heading-row"><h2 id="trial-title">Online A/B test</h2></div>
+      <p>Relative lift over a mix of existing game ads in a 10-day A/B test with device-level random assignment.</p>
+      <table aria-labelledby="trial-title" class="trial-table">
+<thead><tr><th scope="col">Metric</th><th scope="col">Relative lift</th></tr></thead>
+<tbody>
+<tr><th scope="row">Effective view rate</th><td><span class="lift"><span class="bar-scale" aria-hidden="true"><span style="width:96.286%"></span></span><strong>+6.740%</strong></span></td></tr>
+<tr><th scope="row">Click-through rate</th><td><span class="lift"><span class="bar-scale" aria-hidden="true"><span style="width:50.929%"></span></span><strong>+3.565%</strong></span></td></tr>
+<tr><th scope="row">Game DAU (daily active users)</th><td><span class="lift"><span class="bar-scale" aria-hidden="true"><span style="width:26.614%"></span></span><strong>+1.863%</strong></span></td></tr>
+<tr><th scope="row">Returning game devices</th><td><span class="lift"><span class="bar-scale" aria-hidden="true"><span style="width:82.286%"></span></span><strong>+5.760%</strong></span></td></tr>
+</tbody>
+</table>
+    </section>
+    <section class="result-section" aria-labelledby="offline-title">
+      <div class="heading-row"><h2 id="offline-title">Offline evaluation</h2></div>
+      <p>GPT-6 Sol scored personalization, game fidelity and narrative coherence on a 0–10 scale. VBench measured motion smoothness.</p>
+      <table aria-label="Offline evaluation scores by method" class="offline-table">
+<thead><tr><th scope="col">Dimension</th><th scope="col">GameHook</th><th scope="col">Video Editing</th><th scope="col">Non-personal<wbr>ized Generation</th></tr></thead>
+<tbody>
+<tr><th scope="row">Personal<wbr>ization</th><td>8.10</td><td>3.20</td><td>4.00</td></tr>
+<tr><th scope="row">Game Fidelity</th><td>9.10</td><td>8.70</td><td>7.80</td></tr>
+<tr><th scope="row">Narrative Coherence</th><td>8.40</td><td>6.50</td><td>7.90</td></tr>
+<tr><th scope="row">Motion Smoothness</th><td>0.963</td><td>0.878</td><td>0.955</td></tr>
+</tbody>
+</table>
+    </section>
+    <section class="result-section" aria-labelledby="expert-title">
+      <div class="heading-row"><h2 id="expert-title">Human evaluation</h2></div>
+      <p>Eight experts judged blinded ad pairs and could select either ad or a tie. The table reports GameHook’s share of wins among valid judgments.</p>
+      <table aria-label="Percentage of valid expert judgments favoring GameHook">
+<thead><tr><th scope="col">Dimension</th><th scope="col">vs. Video Editing</th><th scope="col">vs. Non-personal<wbr>ized Generation</th></tr></thead>
+<tbody>
+<tr><th scope="row">Personal<wbr>ization</th><td>89.2%</td><td>85.8%</td></tr>
+<tr><th scope="row">Game Fidelity</th><td>61.9%</td><td>73.1%</td></tr>
+<tr><th scope="row">Narrative Coherence</th><td>70.8%</td><td>64.2%</td></tr>
+</tbody>
+</table>
+    </section>
+  </main>
+
+</body>
+</html>

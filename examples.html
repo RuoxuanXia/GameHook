@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Watch personalized game ads and compare hook-to-gameplay transitions, gameplay fidelity, and advertising paradigms from the GameHook paper and appendix.">
+  <title>Example ads | GameHook</title>
+  <link rel="icon" href="data:,">
+  <link rel="preload" href="type/montserrat.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="studio.css">
+  <script defer src="studio.js"></script>
+  <script defer src="examples.js"></script>
+</head>
+<body id="top" class="interior examples-page">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="paper-mast chapter-mast">
+    <a class="project-name" href="index.html">GameHook</a>
+    <h1>Example ads</h1>
+  </header>
+  <nav id="mainnav" aria-label="Project pages">
+    <a href="index.html">Overview</a>
+    <a href="examples.html" aria-current="page">Examples</a>
+    <a href="method.html">Method</a>
+    <a href="results.html">Results</a>
+  </nav>
+  <main id="main" class="shell">
+    <header class="page-title gallery-heading" id="cases">
+      <h2 id="cases-title">Personalized hooks</h2>
+      <button type="button" id="cases-rotation" aria-controls="case-reel" aria-label="Pause automatic scrolling" hidden>
+        <svg width="15" height="15" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+          <path class="pause-icon" d="M4 2.5h3v11H4zm5 0h3v11H9z"/>
+          <path class="play-icon" d="M4 2.5v11L13 8z"/>
+        </svg>
+      </button>
+    </header>
+    <section id="case-reel" class="case-reel" tabindex="0" aria-labelledby="cases-title">
+      <article class="case-panel" id="example-farm" aria-labelledby="title-farm">
+        <div class="portrait" id="choose-farm">
+          <video aria-label="Sorting the family harvest, full ad for Idle Farming" id="case-farm" aria-describedby="caption-farm" controls playsinline preload="none" width="480" height="854" poster="media/farm-hook.webp" src="media/farm.mp4"></video>
+          <button type="button" class="case-play" aria-controls="case-farm" aria-label="Play Sorting the family harvest" hidden></button>
+        </div>
+        <div class="case-story">
+          <header class="case-header">
+            <h2 id="title-farm">Sorting the family harvest</h2>
+            <dl class="case-facts">
+              <div><dt class="sr-only">Game</dt><dd>Idle Farming</dd></div>
+              <div><dt class="sr-only">User group preference</dt><dd data-topic>Animated family drama</dd></div>
+            </dl>
+          </header>
+          <p id="caption-farm" class="case-caption">The view into the harvest crates cuts to an overhead view of the farm plots.</p>
+          <button type="button" aria-controls="case-farm" aria-label="Play transition for Sorting the family harvest" class="text-button" data-transition hidden>Play transition</button>
+        </div>
+      </article>
+      <article class="case-panel" id="example-king" aria-labelledby="title-king">
+        <div class="portrait" id="choose-king">
+          <video aria-label="Stoppage time for the king, full ad for Escape do Rei" id="case-king" aria-describedby="caption-king" controls playsinline preload="none" width="480" height="854" poster="media/king-en-poster.webp" src="media/king-en.mp4"></video>
+          <button type="button" class="case-play" aria-controls="case-king" aria-label="Play Stoppage time for the king" hidden></button>
+        </div>
+        <div class="case-story">
+          <header class="case-header">
+            <h2 id="title-king">Stoppage time for the king</h2>
+            <dl class="case-facts">
+              <div><dt class="sr-only">Game</dt><dd>Escape do Rei</dd></div>
+              <div><dt class="sr-only">User group preference</dt><dd data-topic>Sports drama and commentary</dd></div>
+            </dl>
+          </header>
+          <p id="caption-king" class="case-caption">A glowing football fills the frame before the cut to the king on the puzzle board.</p>
+          <button type="button" aria-controls="case-king" aria-label="Play transition for Stoppage time for the king" class="text-button" data-transition hidden>Play transition</button>
+        </div>
+      </article>
+      <article class="case-panel" id="example-makeup" aria-labelledby="title-makeup">
+        <div class="portrait" id="choose-makeup">
+          <video aria-label="The rainbow eyeshadow reveal, full ad for Makeup Princess" id="case-makeup" aria-describedby="caption-makeup" controls playsinline preload="none" width="480" height="854" poster="media/makeup-hook.webp" src="media/makeup.mp4"></video>
+          <button type="button" class="case-play" aria-controls="case-makeup" aria-label="Play The rainbow eyeshadow reveal" hidden></button>
+        </div>
+        <div class="case-story">
+          <header class="case-header">
+            <h2 id="title-makeup">The rainbow eyeshadow reveal</h2>
+            <dl class="case-facts">
+              <div><dt class="sr-only">Game</dt><dd>Makeup Princess</dd></div>
+              <div><dt class="sr-only">User group preference</dt><dd data-topic>Comedy sketch</dd></div>
+            </dl>
+          </header>
+          <p id="caption-makeup" class="case-caption">The rainbow eyeshadow reveal cuts to a bare eyelid where the player can recreate the look.</p>
+          <button type="button" aria-controls="case-makeup" aria-label="Play transition for The rainbow eyeshadow reveal" class="text-button" data-transition hidden>Play transition</button>
+        </div>
+      </article>
+      <article class="case-panel" id="example-lunch" aria-labelledby="title-lunch">
+        <div class="portrait" id="choose-lunch">
+          <video aria-label="Packing a farewell lunch, full ad for Lunch Box Ready" id="case-lunch" aria-describedby="caption-lunch" controls playsinline preload="none" width="480" height="854" poster="media/lunch-hook.webp" src="media/lunch-planned.mp4"></video>
+          <button type="button" class="case-play" aria-controls="case-lunch" aria-label="Play Packing a farewell lunch" hidden></button>
+        </div>
+        <div class="case-story">
+          <header class="case-header">
+            <h2 id="title-lunch">Packing a farewell lunch</h2>
+            <dl class="case-facts">
+              <div><dt class="sr-only">Game</dt><dd>Lunch Box Ready</dd></div>
+              <div><dt class="sr-only">User group preference</dt><dd data-topic>Personal emotional expression</dd></div>
+            </dl>
+          </header>
+          <p id="caption-lunch" class="case-caption">A father and daughter pack a farewell lunch. The game continues the task from a similar overhead view.</p>
+          <button type="button" aria-controls="case-lunch" aria-label="Play transition for Packing a farewell lunch" class="text-button" data-transition hidden>Play transition</button>
+        </div>
+      </article>
+      <article class="case-panel" id="example-detour" aria-labelledby="title-detour">
+        <div class="portrait" id="choose-detour">
+          <video aria-label="A school bus takes a detour, full ad for Faixa Rápida" id="case-detour" aria-describedby="caption-detour" controls playsinline preload="none" width="480" height="854" poster="media/detour-hook.webp" src="media/detour-planned.mp4"></video>
+          <button type="button" class="case-play" aria-controls="case-detour" aria-label="Play A school bus takes a detour" hidden></button>
+        </div>
+        <div class="case-story">
+          <header class="case-header">
+            <h2 id="title-detour">A school bus takes a detour</h2>
+            <dl class="case-facts">
+              <div><dt class="sr-only">Game</dt><dd>Faixa Rápida</dd></div>
+              <div><dt class="sr-only">User group preference</dt><dd data-topic>News and current affairs</dd></div>
+            </dl>
+          </header>
+          <p id="caption-detour" class="case-caption">The reporter’s detour map cuts to a puzzle where the player reconnects the roads.</p>
+          <button type="button" aria-controls="case-detour" aria-label="Play transition for A school bus takes a detour" class="text-button" data-transition hidden>Play transition</button>
+        </div>
+      </article>
+      <article class="case-panel" id="example-craft" aria-labelledby="title-craft" data-pair="craft" data-before-story="The family carries the finished table into the room and poses beside it.">
+        <div class="portrait" id="choose-craft">
+          <video id="case-craft" aria-label="A handmade tic-tac-toe table, full ad for TicTacToe Pro" aria-describedby="caption-craft" controls playsinline preload="none" width="432" height="768" poster="media/craft-after.webp" src="media/craft-planned.mp4"></video>
+          <button type="button" class="case-play" aria-controls="case-craft" aria-label="Play A handmade tic-tac-toe table" hidden></button>
+        </div>
+        <div class="case-story">
+          <header class="case-header">
+            <h2 id="title-craft">A handmade tic-tac-toe table</h2>
+            <dl class="case-facts">
+              <div><dt class="sr-only">Game</dt><dd>TicTacToe Pro</dd></div>
+              <div><dt class="sr-only">User group preference</dt><dd data-topic>Home DIY and crafts</dd></div>
+            </dl>
+          </header>
+          <p id="caption-craft" class="case-caption">A hand holds a wooden O above an empty square, leaving the next move to the player.</p>
+          <button type="button" aria-controls="case-craft" aria-label="Play transition for A handmade tic-tac-toe table" class="text-button" data-transition data-start="12.0" hidden>Play transition</button>
+        </div>
+      </article>
+      <article class="case-panel" id="example-delivery" aria-labelledby="title-delivery" data-pair="delivery" data-before-story="The cook presents the finished bowl. The delivery game begins with the rider already on the road.">
+        <div class="portrait" id="choose-delivery">
+          <video id="case-delivery" aria-label="A hot meal for the next delivery, full ad for Entrega Alucinante" aria-describedby="caption-delivery" controls playsinline preload="none" width="432" height="768" poster="media/delivery-after.webp" src="media/delivery-after.mp4"></video>
+          <button type="button" class="case-play" aria-controls="case-delivery" aria-label="Play A hot meal for the next delivery" hidden></button>
+        </div>
+        <div class="case-story">
+          <header class="case-header">
+            <h2 id="title-delivery">A hot meal for the next delivery</h2>
+            <dl class="case-facts">
+              <div><dt class="sr-only">Game</dt><dd>Entrega Alucinante</dd></div>
+              <div><dt class="sr-only">User group preference</dt><dd data-topic>Food preparation</dd></div>
+            </dl>
+          </header>
+          <p id="caption-delivery" class="case-caption">A cook hands a packed meal to a courier, and the player takes over the scooter delivery.</p>
+          <button type="button" aria-controls="case-delivery" aria-label="Play transition for A hot meal for the next delivery" class="text-button" data-transition data-start="12.0" hidden>Play transition</button>
+        </div>
+      </article>
+      <article class="case-panel" id="example-birthday" aria-labelledby="title-birthday" data-pair="birthday" data-before-story="The family gathers for a photograph, then the scene cuts to a locked phone.">
+        <div class="portrait" id="choose-birthday">
+          <video id="case-birthday" aria-label="A family birthday call, full ad for Brain Wash" aria-describedby="caption-birthday" controls playsinline preload="none" width="432" height="768" poster="media/birthday-after.webp" src="media/birthday-after.mp4"></video>
+          <button type="button" class="case-play" aria-controls="case-birthday" aria-label="Play A family birthday call" hidden></button>
+        </div>
+        <div class="case-story">
+          <header class="case-header">
+            <h2 id="title-birthday">A family birthday call</h2>
+            <dl class="case-facts">
+              <div><dt class="sr-only">Game</dt><dd>Brain Wash</dd></div>
+              <div><dt class="sr-only">User group preference</dt><dd data-topic>Animated family drama</dd></div>
+            </dl>
+          </header>
+          <p id="caption-birthday" class="case-caption">A family birthday call cuts to the phone the player must unlock.</p>
+          <button type="button" aria-controls="case-birthday" aria-label="Play transition for A family birthday call" class="text-button" data-transition data-start="8.0" hidden>Play transition</button>
+        </div>
+      </article>
+      <article class="case-panel" id="example-balance" aria-labelledby="title-balance" data-pair="balance" data-before-story="A forest challenge ends at a beacon. The next shot introduces a different balancing task.">
+        <div class="portrait" id="choose-balance">
+          <video id="case-balance" aria-label="A balancing act between containers, full ad for Carregador Deslizante" aria-describedby="caption-balance" controls playsinline preload="none" width="432" height="768" poster="media/balance-after.webp" src="media/balance-after.mp4"></video>
+          <button type="button" class="case-play" aria-controls="case-balance" aria-label="Play A balancing act between containers" hidden></button>
+        </div>
+        <div class="case-story">
+          <header class="case-header">
+            <h2 id="title-balance">A balancing act between containers</h2>
+            <dl class="case-facts">
+              <div><dt class="sr-only">Game</dt><dd>Carregador Deslizante</dd></div>
+              <div><dt class="sr-only">User group preference</dt><dd data-topic>Extreme survival challenge</dd></div>
+            </dl>
+          </header>
+          <p id="caption-balance" class="case-caption">A contestant balances with a long pole between shipping containers. The game opens on a similar crossing.</p>
+          <button type="button" aria-controls="case-balance" aria-label="Play transition for A balancing act between containers" class="text-button" data-transition data-start="12.42" hidden>Play transition</button>
+        </div>
+      </article>
+      <article class="case-panel" id="example-fruit" aria-labelledby="title-fruit" data-pair="fruit" data-before-story="Moving day ends with a glass of juice. The game then introduces a basket of fruit.">
+        <div class="portrait" id="choose-fruit">
+          <video id="case-fruit" aria-label="The first fruit basket in a new home, full ad for Mistura de Frutas" aria-describedby="caption-fruit" controls playsinline preload="none" width="432" height="768" poster="media/fruit-after.webp" src="media/fruit-after.mp4"></video>
+          <button type="button" class="case-play" aria-controls="case-fruit" aria-label="Play The first fruit basket in a new home" hidden></button>
+        </div>
+        <div class="case-story">
+          <header class="case-header">
+            <h2 id="title-fruit">The first fruit basket in a new home</h2>
+            <dl class="case-facts">
+              <div><dt class="sr-only">Game</dt><dd>Mistura de Frutas</dd></div>
+              <div><dt class="sr-only">User group preference</dt><dd data-topic>Personal lifestyle vlog</dd></div>
+            </dl>
+          </header>
+          <p id="caption-fruit" class="case-caption">An orange hovers above the packed basket. The player chooses where the next fruit lands.</p>
+          <button type="button" aria-controls="case-fruit" aria-label="Play transition for The first fruit basket in a new home" class="text-button" data-transition data-start="12.0" hidden>Play transition</button>
+        </div>
+      </article>
+      <article class="case-panel" id="example-blackout" aria-labelledby="title-blackout" data-pair="blackout" data-before-story="The woman reacts to a noise in the dark. The next shot cuts straight to a phone keypad.">
+        <div class="portrait" id="choose-blackout">
+          <video id="case-blackout" aria-label="A locked phone in the dark, full ad for Brain Wash" aria-describedby="caption-blackout" controls playsinline preload="none" width="432" height="768" poster="media/blackout-after.webp" src="media/blackout-after.mp4"></video>
+          <button type="button" class="case-play" aria-controls="case-blackout" aria-label="Play A locked phone in the dark" hidden></button>
+        </div>
+        <div class="case-story">
+          <header class="case-header">
+            <h2 id="title-blackout">A locked phone in the dark</h2>
+            <dl class="case-facts">
+              <div><dt class="sr-only">Game</dt><dd>Brain Wash</dd></div>
+              <div><dt class="sr-only">User group preference</dt><dd data-topic>Supernatural horror</dd></div>
+            </dl>
+          </header>
+          <p id="caption-blackout" class="case-caption">A woman reaches for her phone to call for help. Her finger hovers over the keypad at the cut.</p>
+          <button type="button" aria-controls="case-blackout" aria-label="Play transition for A locked phone in the dark" class="text-button" data-transition data-start="12.0" hidden>Play transition</button>
+        </div>
+      </article>
+      <article class="case-panel" id="example-pool" aria-labelledby="title-pool" data-pair="pool" data-before-story="The commentators settle their debate with a high-five. The pool table first appears in gameplay.">
+        <div class="portrait" id="choose-pool">
+          <video id="case-pool" aria-label="Replaying a rebound on the pool table, full ad for Pool Club" aria-describedby="caption-pool" controls playsinline preload="none" width="432" height="768" poster="media/pool-after.webp" src="media/pool-after.mp4"></video>
+          <button type="button" class="case-play" aria-controls="case-pool" aria-label="Play Replaying a rebound on the pool table" hidden></button>
+        </div>
+        <div class="case-story">
+          <header class="case-header">
+            <h2 id="title-pool">Replaying a rebound on the pool table</h2>
+            <dl class="case-facts">
+              <div><dt class="sr-only">Game</dt><dd>Pool Club</dd></div>
+              <div><dt class="sr-only">User group preference</dt><dd data-topic>Brazilian sports drama and commentary</dd></div>
+            </dl>
+          </header>
+          <p id="caption-pool" class="case-caption">The commentators test a football rebound on a pool table, lining up the shot the player takes.</p>
+          <button type="button" aria-controls="case-pool" aria-label="Play transition for Replaying a rebound on the pool table" class="text-button" data-transition data-start="12.0" hidden>Play transition</button>
+        </div>
+      </article>
+      <article class="case-panel" id="example-parking" aria-labelledby="title-parking" data-pair="parking" data-before-story="The parking guard puts his cap back on to finish the joke. The game opens on a parking maneuver.">
+        <div class="portrait" id="choose-parking">
+          <video id="case-parking" aria-label="The cab fits. Will the trailer?, full ad for Mestre Estacionar" aria-describedby="caption-parking" controls playsinline preload="none" width="432" height="768" poster="media/parking-after.webp" src="media/parking-after.mp4"></video>
+          <button type="button" class="case-play" aria-controls="case-parking" aria-label="Play The cab fits. Will the trailer?" hidden></button>
+        </div>
+        <div class="case-story">
+          <header class="case-header">
+            <h2 id="title-parking">The cab fits. Will the trailer?</h2>
+            <dl class="case-facts">
+              <div><dt class="sr-only">Game</dt><dd>Mestre Estacionar</dd></div>
+              <div><dt class="sr-only">User group preference</dt><dd data-topic>Brazilian comedy sketch</dd></div>
+            </dl>
+          </header>
+          <p id="caption-parking" class="case-caption">The truck’s cab clears the turn. An overhead cut leaves its trailer for the player to straighten.</p>
+          <button type="button" aria-controls="case-parking" aria-label="Play transition for The cab fits. Will the trailer?" class="text-button" data-transition data-start="12.0" hidden>Play transition</button>
+        </div>
+      </article>
+    </section>
+    <section id="comparisons" aria-labelledby="comparisons-title">
+      <h2 id="comparisons-title">Comparisons</h2>
+      <div class="comparison-tabs" role="tablist" aria-labelledby="comparisons-title" hidden>
+        <button type="button" role="tab" id="tab-grpo" aria-controls="grpo">Before &amp; after GRPO</button>
+        <button type="button" role="tab" id="tab-fidelity" aria-controls="fidelity">Gameplay fidelity</button>
+        <button type="button" role="tab" id="tab-approaches" aria-controls="approaches">Advertising paradigms</button>
+      </div>
+      <section class="study comparison" id="grpo" aria-labelledby="grpo-title">
+        <h3 class="panel-name" id="grpo-title">Hook-to-gameplay transitions before and after GRPO</h3>
+        <div class="study-filters" hidden>
+          <label>Topic <select id="pair-story"></select></label>
+        </div>
+        <div class="grpo-comparison">
+          <h3 id="pair-game">TicTacToe Pro</h3>
+          <div class="grpo-films" data-playback-group>
+            <figure>
+              <h4 id="grpo-before-title">Before GRPO</h4>
+              <video id="grpo-before" controls playsinline preload="metadata" width="432" height="768" aria-labelledby="pair-game grpo-before-title" aria-describedby="pair-before" poster="media/craft-before.webp" src="media/grpo/craft-before.mp4"></video>
+              <figcaption id="pair-before">The family carries the finished table into the room and poses beside it.</figcaption>
+            </figure>
+            <figure>
+              <h4 id="grpo-after-title">After GRPO</h4>
+              <video id="grpo-after" controls playsinline preload="metadata" width="432" height="768" aria-labelledby="pair-game grpo-after-title" aria-describedby="pair-after" poster="media/craft-after.webp" src="media/grpo/craft-after.mp4"></video>
+              <figcaption id="pair-after">A hand holds a wooden O above an empty square, leaving the next move to the player.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+      <section class="study comparison" id="fidelity" aria-labelledby="fidelity-title">
+        <h3 class="panel-name" id="fidelity-title">Gameplay fidelity</h3>
+        <p id="fidelity-order" class="sr-only">The first panel shows the gameplay recording used by GameHook. The other panels show gameplay generated from the same ad script with text only, three reference frames, or a reference video.</p>
+        <figure class="fidelity-scene" aria-labelledby="fidelity-lunch-title">
+          <h3 id="fidelity-lunch-title">Packing a lunch box <span>Lunch Box Ready</span></h3>
+          <video data-fidelity-film="lunch" data-layout="grid" aria-labelledby="fidelity-lunch-title" aria-describedby="fidelity-order fidelity-lunch-note" controls muted playsinline preload="none" width="880" height="1688" poster="media/fidelity-lunch-grid.webp" src="media/fidelity-lunch-grid.mp4"></video>
+          <figcaption id="fidelity-lunch-note">In the recording, fruit fills the right compartment one color at a time, with ingredients still visible in the bowls. With a video reference, the colors mix and all three bowls stay empty.</figcaption>
+        </figure>
+        <figure class="fidelity-scene" aria-labelledby="fidelity-phone-title">
+          <h3 id="fidelity-phone-title">Unlocking a phone <span>Brain Wash</span></h3>
+          <video data-fidelity-film="phone" data-layout="grid" aria-labelledby="fidelity-phone-title" aria-describedby="fidelity-order fidelity-phone-note" controls muted playsinline preload="none" width="880" height="1688" poster="media/fidelity-phone-grid.webp" src="media/fidelity-phone-grid.mp4"></video>
+          <figcaption id="fidelity-phone-note">The recorded keypad rejects 1234 and clears all four slots. With a video reference, the red cross appears, the entry and reset are skipped, and the keypad gains 0 and #.</figcaption>
+        </figure>
+      </section>
+      <section class="study" id="approaches" aria-labelledby="approaches-title">
+        <h3 class="approaches-heading" id="approaches-title">Three advertising paradigms for <i>Entrega Alucinante</i></h3>
+        <div class="approach-videos">
+          <figure>
+            <h3>Video Editing</h3>
+            <video aria-label="Video Editing for Entrega Alucinante" controls playsinline preload="none" width="488" height="768" poster="media/delivery-editing.webp" src="media/delivery-editing.mp4"></video>
+            <figcaption>The ad opens directly on recorded scooter delivery gameplay.</figcaption>
+          </figure>
+          <figure>
+            <h3>Non-personalized Generation</h3>
+            <video aria-label="Non-personalized Generation for Entrega Alucinante" controls playsinline preload="none" width="488" height="768" poster="media/delivery-generation.webp" src="media/delivery-generation.mp4"></video>
+            <figcaption>The generated rider skids along the curb, a maneuver absent from the recording.</figcaption>
+          </figure>
+          <figure>
+            <h3>GameHook</h3>
+            <video aria-label="The GameHook food preparation ad for Entrega Alucinante" controls playsinline preload="none" width="432" height="768" poster="media/delivery-after.webp" src="media/delivery-after.mp4"></video>
+            <figcaption>A cook prepares a meal. As the rider picks up the order, the ad cuts to recorded delivery gameplay.</figcaption>
+          </figure>
+        </div>
+      </section>
+    </section>
+  </main>
+</body>
+</html>
